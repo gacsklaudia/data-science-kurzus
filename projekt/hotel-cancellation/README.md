@@ -1,3 +1,4 @@
+Csudai Máté, Gács Klaudia, Ráday Gábor
 # Predicting hotel booking cancellations: two hotels, two models
 
 When a booking comes in, can we tell whether it will be cancelled? This project answers the question separately for a **city hotel in Lisbon** and a **resort hotel in the Algarve**, and compares the two models. Everything is in one notebook, [`hotel_cancellation.ipynb`](hotel_cancellation.ipynb), which follows the full path:
